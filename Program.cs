@@ -86,7 +86,7 @@ namespace FO4AudioBooster
 
             txtProcessNames = new TextBox
             {
-                Text = "fifa4zf, fconline, fifa4, fc_online",
+                Text = "fczf,fclauncher",
                 Location = new Point(15, y),
                 Size = new Size(475, 24)
             };
