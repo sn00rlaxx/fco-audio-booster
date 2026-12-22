@@ -3,7 +3,7 @@
 Công cụ nhỏ gọn cho Windows giúp giữ và làm tiếng game **FC Online (FIFA Online 4)** to và nổi bật hơn khi chơi.
 
 ## Tính năng
-- **Khóa âm lượng game ở mức 100%:** Tự động theo dõi các tiến trình game (`fconline`, `fifa4zf`, `fifa4`, `fc_online`, có thể thêm tên tùy ý) và giữ mức âm lượng 100%, tránh bị Windows hoặc các ứng dụng gọi thoại tự động giảm nhỏ tiếng.
+- **Khóa âm lượng game ở mức 100%:** Tự động theo dõi các tiến trình game (`fczf`,`fclauncher`, có thể thêm tên tùy ý) và giữ mức âm lượng 100%, tránh bị Windows hoặc các ứng dụng gọi thoại tự động giảm nhỏ tiếng.
 - **Chế độ Tập Trung (Focus Mode):** Giảm âm lượng các ứng dụng khác (trình duyệt, Discord, trình phát nhạc...) xuống mức tùy chọn để tiếng game nổi bật hơn.
 - **Chỉnh Master Volume tự động:** Tùy chọn tự động đặt âm lượng tổng của Windows lên mức mong muốn khi game đang chạy.
 - **Khuếch đại vượt 100% (+0 dB đến +15 dB):** Hỗ trợ ghi cấu hình Preamp nếu máy có cài sẵn [Equalizer APO](https://sourceforge.net/projects/equalizerapo/).
